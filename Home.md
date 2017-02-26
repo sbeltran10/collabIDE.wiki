@@ -1,8 +1,9 @@
 # CollabIDE
 
-## Application Design
+## Design
 
-### - Use case diagram
-### - Entity-Relationship diagram
-### - Deployment diagram
+### Use case diagram
+### Entity-Relationship diagram
+### Deployment diagram
+### UI Mockup
 
