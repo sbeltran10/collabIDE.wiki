@@ -45,18 +45,25 @@
 
 | Editing a fragment of code | Developer                                                          | System                                                                                                  |
 |----------------------------|--------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
-| 1.2                        | Replaces a fragment of code written previously with a new fragment | Saves the fragment of code written and replaces the highlighthing with the developer's associated color |
+| 1.2                        | Replaces a fragment of code written previously with a new fragment | Saves the fragment of code written and replaces the highlighting with the developer's associated color |
 **Post-conditions:** The character or characters are printed on the editor highlighted with the developer's associated color.
 
 * **Choose contributions**
 
-**Description:** Describes how a developer chooses which fragments of code are "Active" in the editor.
+**Description:** Describes how a developer chooses which fragments of code are active in the editor.
 
 **Pre-conditions:** The developer has successfully logged into the project.
 
-**Flow of Events**
+**Flow of Events:**
 
-**Alternative Flows**
+|   | Developer                                                                                     | System                                                                                        |
+|---|-----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+| 1 | The developer selects a developer whose fragments of code he wishes to activate or deactivate | Finds all the fragments of code associated with the selected developer's code                 |
+| 2 |                                                                                               | Hides or shows the fragments of code depending if the fragments were deactivated or activated |
+
+**Alternative Flows:**
+
+None.
 
 **Post-conditions:** The editor only shows the "Active" fragments of code.
 
@@ -66,9 +73,17 @@
 
 **Pre-conditions:** The developer has successfully logged into the project and the file's name field is not empty.
 
-**Flow of Events**
+**Flow of Events:**
 
-**Alternative Flows**
+|   | Developer                                        | System                                                                           |
+|---|--------------------------------------------------|----------------------------------------------------------------------------------|
+| 1 | The developer selects the option "Generate file" | Gets all the active fragments of code in the editor                              |
+| 2 |                                                  | Exports the code to a file without the color highlighthing present in the editor |
+| 3 |                                                  | Downloads the file on the developer's browser                                    |
+
+**Alternative Flows:**
+
+None.
 
 **Post-conditions:** The product's file is downloaded on the developer's browser.
 
