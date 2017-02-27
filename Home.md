@@ -16,7 +16,7 @@
  * **Pre-conditions:** The developer has successfully logged into the project.
  * **Flow of Events**
  * **Alternative Flows**
- * **Post-conditions:** The character or characters wrote are printed on the editor highlighted with the developer's associated color.
+ * **Post-conditions:** The character or characters are printed on the editor highlighted with the developer's associated color.
 
 3. **Choose contributions**
  * **Description:** Describes how a developer chooses which fragments of code are "Active" in the editor.
