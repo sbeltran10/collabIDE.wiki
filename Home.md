@@ -107,7 +107,16 @@ None.
 
 ## Entity-Relationship diagram
 
+The entities shown in the diagram are based on the [firepad's documentation](https://firepad.io/docs/), firepad is the code editor which will be used in the application.
 ![MER diagram](https://raw.githubusercontent.com/sbeltran10/collabIDE/master/documents/designImages/MER.png)
+
+| Entity     | Description                                                                                                               |
+|------------|---------------------------------------------------------------------------------------------------------------------------|
+| Project    | Represents a project in which there is one editor and many developers.                                                    |
+| User       | Represents a developer of a project, a developer may have different credentials for each project.                         |
+| Revision   | Represent a revision made by a developer, a revision is made up of many operations.                                       |
+| Operation  | Represents an edition or insertion of text.                                                                               |
+| Checkpoint | Represents the current checkpoint of the project, this is all of the revisions that have been made up to a certain point. |
 
 ## Deployment diagram
 ## UI Mockup
