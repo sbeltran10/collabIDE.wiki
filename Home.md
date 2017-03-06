@@ -87,7 +87,28 @@ None.
 
 **Post-conditions:** The product's file is downloaded on the developer's browser.
 
+* **Select editor's view mode**
+
+**Description:** Describes how a developer selects the editor's visualization mode, and how this impacts the way the code is shown.
+
+**Pre-conditions:** The developer has successfully logged into the project.
+
+**Flow of Events:**
+
+|   | Developer                                                                                          | System                                                                 |
+|---|----------------------------------------------------------------------------------------------------|------------------------------------------------------------------------|
+| 1 | The developer selects the "Product generation" or "Developer's contributions" visualization modes. | Changes how contribution choosing works depending on the mode selected. |
+
+**Alternative Flows:**
+
+None.
+
+**Post-conditions:** The editor now uses the selected mode for contribution choosing.
+
 ## Entity-Relationship diagram
+
+![MER diagram](https://raw.githubusercontent.com/sbeltran10/collabIDE/master/documents/designImages/MER.png)
+
 ## Deployment diagram
 ## UI Mockup
 
