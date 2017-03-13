@@ -119,6 +119,9 @@ The entities shown in the diagram are based on the [firepad's documentation](htt
 | Checkpoint | Represents the current checkpoint of the project, this is all of the revisions that have been made up to a certain point. |
 
 ## Deployment diagram
+
+![Deployment diagram](https://raw.githubusercontent.com/sbeltran10/collabIDE/master/documents/designImages/deployment.png)
+
 ## UI Mockup
 
 ![Use case diagram](https://raw.githubusercontent.com/sbeltran10/collabIDE/master/documents/designImages/MockupUI.png)
